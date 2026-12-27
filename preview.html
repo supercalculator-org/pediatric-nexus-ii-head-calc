@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0 vs 1 Point: Four Regional Parameter Sets Split Pediatric NEXUS II Head CT at the Threshold — Offline Preview</title>
+<style>
+:root{--blue:#2563EB;--slate:#0F172A;--muted:#64748B;--line:#E2E8F0;--bg:#F8FAFC;--ok:#059669;--warn:#D97706;--crit:#DC2626}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--slate);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+h1{font-size:26px;line-height:1.3;margin:8px 0 6px}h2{font-size:18px;margin:26px 0 12px}.sub{color:var(--muted);font-size:14px}
+.chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:99px;background:#EFF6FF;color:var(--blue);margin-right:6px}
+.chip.dark{background:#E2E8F0;color:var(--slate)}.grid{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.03em}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--slate)}
+input:focus,select:focus{outline:2px solid #BFDBFE;border-color:var(--blue)}.row{display:flex;gap:8px}.row>*{flex:1}
+button{cursor:pointer;font:inherit;font-weight:600;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--slate);padding:9px 14px}
+button:hover{border-color:var(--blue);color:var(--blue)}button.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button.primary:hover{background:#1D4ED8;color:#fff}
+.btnbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.result{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:2px 0 2px}.unit{color:var(--muted);font-size:13px}
+.status{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:3px 10px;border-radius:99px}
+.status.safe{background:#ECFDF5;color:var(--ok)}.status.warning{background:#FFFBEB;color:var(--warn)}.status.critical{background:#FEF2F2;color:var(--crit)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#F8FAFC}td.mono,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:12px;height:170px;padding:10px 0;border-bottom:1px solid var(--line)}.bar{flex:1;background:linear-gradient(180deg,#60A5FA,#2563EB);border-radius:6px 6px 0 0;min-height:4px;position:relative}
+.bar.hl{background:linear-gradient(180deg,#FCD34D,#D97706)}.bar span{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted)}
+.xlab{display:flex;gap:12px;margin-top:8px;font-size:11px;color:var(--muted);text-align:center}.xlab>*{flex:1;word-break:break-word}
+footer{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.small{font-size:12px;color:var(--muted)}a{color:var(--blue)}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header>
+<span class="chip">Health &amp; Clinical</span><span class="chip dark">HC-08</span><span class="chip dark">trend</span>
+<h1>0 vs 1 Point: Four Regional Parameter Sets Split Pediatric NEXUS II Head CT at the Threshold</h1>
+<div class="sub">Same 7-step rule, two outcomes: Mainland China and the EU land at 0 points on the safe side; North America and Asia-Pacific/Other land at 1 point on the warning side.</div>
+<div class="sub" style="margin-top:6px">Offline interactive preview · single file, zero CDN · 2 real calculators inlined</div>
+</header>
+<h2>Chart data · bar (points)</h2><div class="card"><div class="bars">
+<div class="bar" style="height:4px"><span>0</span></div>
+<div class="bar hl" style="height:140px"><span>1</span></div>
+<div class="bar" style="height:4px"><span>0</span></div>
+<div class="bar" style="height:140px"><span>1</span></div>
+</div><div class="xlab">
+<div>Mainland China</div>
+<div>North America</div>
+<div>European Union</div>
+<div>Asia-Pacific/Other</div>
+</div></div>
+<h2>Interactive calculator</h2>
+<div class="grid">
+<div class="card"><label>Calculator</label><select id="calcSel"></select><div id="fields"></div>
+<label>Preset (sample_cases)</label><select id="caseSel"></select>
+<div class="btnbar"><button class="primary" id="runBtn">Run calculation</button><button id="resetBtn">Reset defaults</button></div>
+<p class="small" style="margin-top:14px">Switch parameters above — results recompute instantly. All logic is the exact <code>implementation.js_code</code> from SuperCalculator, inlined into this file.</p></div>
+<div class="card"><div class="sub">PRIMARY OUTPUT</div><div class="result" id="mainOut">—</div><div class="unit" id="mainUnit"></div>
+<div style="margin-top:10px"><span class="status safe" id="statusBadge">safe</span> <span class="small" id="calcId"></span></div>
+<h2 style="margin-top:22px">All outputs</h2><table><thead><tr><th>Output</th><th>Value</th><th>Unit</th></tr></thead><tbody id="outBody"></tbody></table>
+<h2 style="margin-top:22px">Audit steps</h2><table><thead><tr><th>#</th><th>Formula</th><th>Substituted</th><th>Value</th><th>Unit</th></tr></thead><tbody id="stepBody"></tbody></table></div>
+</div>
+<footer><div>MIT © TRANSCEND DATA LLC · <a href="https://www.supercalculator.top/insights/pediatric-nexus-ii-head-ct-region-parameter-comparison" target="_blank" rel="noopener">https://www.supercalculator.top/insights/pediatric-nexus-ii-head-ct-region-parameter-comparison</a></div>
+<a id="pdfBtn" href="https://www.supercalculator.top/calc/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509" target="_blank" rel="noopener"><button class="primary">前往 SuperCalculator 导出带审计链 PDF 报告 →</button></a></footer>
+</div><script>
+const SCHEMAS = {"pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509":{"id":"HC-1509","title":"Pediatric NEXUS II Head CT Decision Instrument for Blunt Trauma","url":"https://www.supercalculator.top/calc/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509","inputs":[{"key":"skull_fracture","type":"select","def":0,"unit":"empty","units":["empty"],"min":0,"max":1,"step":1,"options":[0,1]},{"key":"altered_mental_status","type":"select","def":0,"unit":"empty","units":["empty"],"min":0,"max":1,"step":1,"options":[0,1]},{"key":"loc","type":"select","def":0,"unit":"empty","units":["empty"],"min":0,"max":1,"step":1,"options":[0,1]},{"key":"vomiting","type":"select","def":0,"unit":"empty","units":["empty"],"min":0,"max":1,"step":1,"options":[0,1]},{"key":"severe_headache","type":"select","def":0,"unit":"empty","units":["empty"],"min":0,"max":1,"step":1,"options":[0,1]}],"outputs":[{"key":"nexus_score","unit":"points","primary":true},{"key":"risk_category","unit":"category","primary":false}],"cases":[{"case_id":"case-01-standard","name":"Standard Adult Baseline Case","inputs":{"skull_fracture":0,"altered_mental_status":0,"loc":0,"vomiting":0,"severe_headache":0},"units":{"skull_fracture":"empty","altered_mental_status":"empty","loc":"empty","vomiting":"empty","severe_headache":"empty"}},{"case_id":"case-02-high-load","name":"Borderline / Mild Abnormal Case","inputs":{"skull_fracture":0,"altered_mental_status":0,"loc":0,"vomiting":1,"severe_headache":0},"units":{"skull_fracture":"empty","altered_mental_status":"empty","loc":"empty","vomiting":"empty","severe_headache":"empty"}},{"case_id":"case-03-critical-alert","name":"Severe High-Risk Alert Case","inputs":{"skull_fracture":1,"altered_mental_status":1,"loc":1,"vomiting":1,"severe_headache":1},"units":{"skull_fracture":"empty","altered_mental_status":"empty","loc":"empty","vomiting":"empty","severe_headache":"empty"}},{"case_id":"case-04-imperial-units","name":"US / Conventional Units Conversion","inputs":{"skull_fracture":1,"altered_mental_status":0,"loc":0,"vomiting":1,"severe_headache":0},"units":{"skull_fracture":"empty","altered_mental_status":"empty","loc":"empty","vomiting":"empty","severe_headache":"empty"}},{"case_id":"case-05-precision-check","name":"Special Population Calibration","inputs":{"skull_fracture":0,"altered_mental_status":1,"loc":0,"vomiting":0,"severe_headache":0},"units":{"skull_fracture":"empty","altered_mental_status":"empty","loc":"empty","vomiting":"empty","severe_headache":"empty"}}]},"e4-life_support-07-014--hc-4441":{"id":"HC-4441","title":"IEC 60601-2-19 Infant Incubator Warm-up Time & Steady-State Temperature Uniformity Calculator","url":"https://www.supercalculator.top/calc/e4-life_support-07-014--hc-4441","inputs":[{"key":"setpoint_temp","type":"number","def":32,"unit":"°C","units":["°C","°F","K"],"min":28,"max":38,"step":0.1,"options":null},{"key":"ambient_temp","type":"number","def":21,"unit":"°C","units":["°C","°F","K"],"min":10,"max":30,"step":0.1,"options":null},{"key":"warmup_time","type":"number","def":20,"unit":"min","units":["min","s","h"],"min":0,"max":180,"step":0.1,"options":null},{"key":"temp_uniformity","type":"number","def":0.5,"unit":"°C","units":["°C","°F"],"min":0,"max":5,"step":0.01,"options":null},{"key":"temp_fluctuation","type":"number","def":0.3,"unit":"°C","units":["°C","°F"],"min":0,"max":3,"step":0.01,"options":null},{"key":"sensor_accuracy","type":"number","def":0.1,"unit":"°C","units":["°C","°F"],"min":0.01,"max":1,"step":0.01,"options":null},{"key":"relative_humidity","type":"number","def":60,"unit":"%","units":["%"],"min":20,"max":95,"step":1,"options":null},{"key":"device_mode","type":"select","def":"incubator","unit":"","units":[],"min":0,"max":0,"step":0,"options":["incubator","hybrid","radiant_warmer"]}],"outputs":[{"key":"composite_margin_index","unit":"%","primary":true},{"key":"normalized_warmup_time","unit":"min","primary":false},{"key":"warmup_rate","unit":"°C/min","primary":false},{"key":"warmup_margin_pct","unit":"%","primary":false},{"key":"uniformity_margin_pct","unit":"%","primary":false},{"key":"fluctuation_margin_pct","unit":"%","primary":false},{"key":"composite_risk_index","unit":"","primary":false},{"key":"measurement_uncertainty","unit":"°C","primary":false}],"cases":[{"case_id":"case-01-standard","name":"Standard Adult Baseline Case","inputs":{"setpoint_temp":32,"ambient_temp":21,"warmup_time":20,"temp_uniformity":0.5,"temp_fluctuation":0.3,"sensor_accuracy":0.1,"relative_humidity":60,"device_mode":"incubator"},"units":{"setpoint_temp":"°C","ambient_temp":"°C","warmup_time":"min","temp_uniformity":"°C","temp_fluctuation":"°C","sensor_accuracy":"°C","relative_humidity":"%"}},{"case_id":"case-02-high-load","name":"Borderline / Mild Abnormal Case","inputs":{"setpoint_temp":34,"ambient_temp":20,"warmup_time":28,"temp_uniformity":0.7,"temp_fluctuation":0.42,"sensor_accuracy":0.15,"relative_humidity":70,"device_mode":"hybrid"},"units":{"setpoint_temp":"°C","ambient_temp":"°C","warmup_time":"min","temp_uniformity":"°C","temp_fluctuation":"°C","sensor_accuracy":"°C","relative_humidity":"%"}},{"case_id":"case-03-critical-alert","name":"Severe High-Risk Alert Case","inputs":{"setpoint_temp":36,"ambient_temp":18,"warmup_time":45,"temp_uniformity":1.2,"temp_fluctuation":0.7,"sensor_accuracy":0.3,"relative_humidity":85,"device_mode":"incubator"},"units":{"setpoint_temp":"°C","ambient_temp":"°C","warmup_time":"min","temp_uniformity":"°C","temp_fluctuation":"°C","sensor_accuracy":"°C","relative_humidity":"%"}},{"case_id":"case-04-imperial-units","name":"US / Conventional Units Conversion","inputs":{"setpoint_temp":89.6,"ambient_temp":69.8,"warmup_time":1200,"temp_uniformity":0.9,"temp_fluctuation":0.54,"sensor_accuracy":0.18,"relative_humidity":60,"device_mode":"incubator"},"units":{"setpoint_temp":"°F","ambient_temp":"°F","warmup_time":"s","temp_uniformity":"°F","temp_fluctuation":"°F","sensor_accuracy":"°F","relative_humidity":"%"}},{"case_id":"case-05-precision-check","name":"Special Population Calibration","inputs":{"setpoint_temp":33,"ambient_temp":22,"warmup_time":18,"temp_uniformity":0.35,"temp_fluctuation":0.2,"sensor_accuracy":0.08,"relative_humidity":55,"device_mode":"hybrid"},"units":{"setpoint_temp":"°C","ambient_temp":"°C","warmup_time":"min","temp_uniformity":"°C","temp_fluctuation":"°C","sensor_accuracy":"°C","relative_humidity":"%"}}]}};
+const CALCS = {};
+CALCS["pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509"] = (function () {
+function calculate(inputs, units) {
+  const g = (k, d) => {
+    const v = inputs && inputs[k];
+    if (v === undefined || v === null || v === '') return d;
+    const n = Number(v);
+    return Number.isFinite(n) ? n : d;
+  };
+  const steps = [];
+  let stepNo = 0;
+  const push = (key, formula, substituted, value, unit) => {
+    stepNo += 1;
+    steps.push({ step_no: stepNo, key, formula, substituted, value, unit });
+  };
+
+  const sf = g('skull_fracture', 0) ? 1 : 0;
+  const ams = g('altered_mental_status', 0) ? 1 : 0;
+  const loc = g('loc', 0) ? 1 : 0;
+  const vom = g('vomiting', 0) ? 1 : 0;
+  const ha = g('severe_headache', 0) ? 1 : 0;
+
+  push('skull_fracture', 'skull_fracture (0/1)', `skull_fracture=${sf}`, sf, 'points');
+  push('altered_mental_status', 'altered_mental_status (0/1)', `ams=${ams}`, ams, 'points');
+  push('loc', 'loc (0/1)', `loc=${loc}`, loc, 'points');
+  push('vomiting', 'vomiting (0/1)', `vomiting=${vom}`, vom, 'points');
+  push('severe_headache', 'severe_headache (0/1)', `headache=${ha}`, ha, 'points');
+
+  const score = sf + ams + loc + vom + ha;
+  push('nexus_score', 'score = sf + ams + loc + vom + ha', `${sf}+${ams}+${loc}+${vom}+${ha}`, score, 'points');
+
+  let category, status, idx;
+  if (score === 0) { category = 0; status = 'safe'; idx = 0; }
+  else if (score === 1) { category = 1; status = 'warning'; idx = 1; }
+  else { category = 2; status = 'critical'; idx = 2; }
+  push('risk_category', 'category = f(score)', `score=${score} -> cat=${category}`, category, 'category');
+
+  return {
+    outputs: { nexus_score: score, risk_category: category },
+    steps,
+    status,
+    triggered_threshold_index: idx
+  };
+}
+return { calculate };
+})();
+
+CALCS["e4-life_support-07-014--hc-4441"] = (function () {
+function calculate(inputs, units) {
+  const inp = inputs || {};
+  const u = units || {};
+  const num = (v, d) => (typeof v === 'number' && isFinite(v)) ? v : d;
+  const rnd = (v, d) => { const p = Math.pow(10, d); return Math.round(v * p) / p; };
+  const absTemp = (v, unit) => {
+    if (unit === '°F' || unit === 'F') return (v - 32) * 5 / 9;
+    if (unit === 'K') return v - 273.15;
+    return v;
+  };
+  const deltaTemp = (v, unit) => {
+    if (unit === '°F' || unit === 'F') return v * 5 / 9;
+    return v;
+  };
+  const toMin = (v, unit) => {
+    if (unit === 's') return v / 60;
+    if (unit === 'h') return v * 60;
+    return v;
+  };
+  const steps = [];
+  const push = (key, formula, substituted, value, unit) => {
+    steps.push({ step_no: steps.length + 1, key, formula, substituted, value, unit });
+  };
+
+  const setpointC = absTemp(num(inp.setpoint_temp, 32), u.setpoint_temp || '°C');
+  const ambientC = absTemp(num(inp.ambient_temp, 21), u.ambient_temp || '°C');
+  const warmupMin = toMin(num(inp.warmup_time, 20), u.warmup_time || 'min');
+  const uniformityC = deltaTemp(num(inp.temp_uniformity, 0.5), u.temp_uniformity || '°C');
+  const fluctuationC = deltaTemp(num(inp.temp_fluctuation, 0.3), u.temp_fluctuation || '°C');
+  const accuracyC = deltaTemp(num(inp.sensor_accuracy, 0.1), u.sensor_accuracy || '°C');
+  const rh = num(inp.relative_humidity, 60);
+  const mode = inp.device_mode || 'incubator';
+
+  push('setpoint_temp', 'T_set = f(v, unit)', num(inp.setpoint_temp, 32) + ' ' + (u.setpoint_temp || '°C') + ' -> ' + rnd(setpointC, 3) + ' °C', rnd(setpointC, 3), '°C');
+  push('ambient_temp', 'T_amb = f(v, unit)', num(inp.ambient_temp, 21) + ' ' + (u.ambient_temp || '°C') + ' -> ' + rnd(ambientC, 3) + ' °C', rnd(ambientC, 3), '°C');
+  push('warmup_time', 't_warm = f(v, unit)', num(inp.warmup_time, 20) + ' ' + (u.warmup_time || 'min') + ' -> ' + rnd(warmupMin, 3) + ' min', rnd(warmupMin, 3), 'min');
+  push('temp_uniformity', 'U = f(v, unit)', num(inp.temp_uniformity, 0.5) + ' ' + (u.temp_uniformity || '°C') + ' -> ' + rnd(uniformityC, 3) + ' °C', rnd(uniformityC, 3), '°C');
+  push('temp_fluctuation', 'F = f(v, unit)', num(inp.temp_fluctuation, 0.3) + ' ' + (u.temp_fluctuation || '°C') + ' -> ' + rnd(fluctuationC, 3) + ' °C', rnd(fluctuationC, 3), '°C');
+  push('sensor_accuracy', 'a = f(v, unit)', num(inp.sensor_accuracy, 0.1) + ' ' + (u.sensor_accuracy || '°C') + ' -> ' + rnd(accuracyC, 3) + ' °C', rnd(accuracyC, 3), '°C');
+  push('relative_humidity', 'RH = 环境相对湿度', String(rh) + ' %', rh, '%');
+  push('device_mode', 'mode = 设备类型', String(mode), 0, '');
+
+  let deltaT = setpointC - ambientC;
+  let deltaTValid = true;
+  if (deltaT <= 0.5) { deltaT = 0.5; deltaTValid = false; }
+  push('delta_t', 'ΔT = T_set − T_amb', rnd(setpointC, 2) + ' − ' + rnd(ambientC, 2) + ' = ' + rnd(deltaT, 3), rnd(deltaT, 3), '°C');
+
+  let rate = 0;
+  if (warmupMin > 0) rate = deltaT / warmupMin;
+  push('warmup_rate', 'k = ΔT / t_warm', rnd(deltaT, 3) + ' / ' + rnd(warmupMin, 3) + ' = ' + rnd(rate, 4), rnd(rate, 4), '°C/min');
+
+  const DT_REF = 11.0;
+  let tNorm = 999;
+  if (rate > 1e-9) tNorm = DT_REF / rate;
+  push('normalized_warmup_time', 't_norm = ΔT_ref / k', DT_REF + ' / ' + rnd(rate, 4) + ' = ' + rnd(tNorm, 3), rnd(tNorm, 3), 'min');
+
+  const T_LIM = 30.0, U_LIM = 0.8, F_LIM = 0.5;
+  push('limits', 'IEC 60601-2-19 限值', 'T_LIM=30 min, U_LIM=0.8 °C, F_LIM=0.5 °C', T_LIM, 'min');
+
+  const rT = tNorm / T_LIM;
+  const rU = uniformityC / U_LIM;
+  const rF = fluctuationC / F_LIM;
+  push('ratio_warmup', 'r_T = t_norm / T_LIM', rnd(tNorm, 3) + ' / ' + T_LIM + ' = ' + rnd(rT, 4), rnd(rT, 4), '');
+  push('ratio_uniformity', 'r_U = U / U_LIM', rnd(uniformityC, 3) + ' / ' + U_LIM + ' = ' + rnd(rU, 4), rnd(rU, 4), '');
+  push('ratio_fluctuation', 'r_F = F / F_LIM', rnd(fluctuationC, 3) + ' / ' + F_LIM + ' = ' + rnd(rF, 4), rnd(rF, 4), '');
+
+  const riskIndex = Math.max(rT, rU, rF);
+  push('composite_risk_index', 'R = max(r_T, r_U, r_F)', 'max(' + rnd(rT, 4) + ', ' + rnd(rU, 4) + ', ' + rnd(rF, 4) + ') = ' + rnd(riskIndex, 4), rnd(riskIndex, 4), '');
+
+  let marginIndex = 100 * (1 - riskIndex);
+  if (marginIndex < -100) marginIndex = -100;
+  if (marginIndex > 100) marginIndex = 100;
+  push('composite_margin_index', 'M = 100 × (1 − R)', '100 × (1 − ' + rnd(riskIndex, 4) + ') = ' + rnd(marginIndex, 2), rnd(marginIndex, 2), '%');
+
+  const mT = (T_LIM - tNorm) / T_LIM * 100;
+  const mU = (U_LIM - uniformityC) / U_LIM * 100;
+  const mF = (F_LIM - fluctuationC) / F_LIM * 100;
+  push('warmup_margin_pct', 'm_T = (T_LIM − t_norm)/T_LIM × 100', '(' + T_LIM + ' − ' + rnd(tNorm, 3) + ')/' + T_LIM + ' × 100 = ' + rnd(mT, 2), rnd(mT, 2), '%');
+  push('uniformity_margin_pct', 'm_U = (U_LIM − U)/U_LIM × 100', '(' + U_LIM + ' − ' + rnd(uniformityC, 3) + ')/' + U_LIM + ' × 100 = ' + rnd(mU, 2), rnd(mU, 2), '%');
+  push('fluctuation_margin_pct', 'm_F = (F_LIM − F)/F_LIM × 100', '(' + F_LIM + ' − ' + rnd(fluctuationC, 3) + ')/' + F_LIM + ' × 100 = ' + rnd(mF, 2), rnd(mF, 2), '%');
+
+  const uMeas = Math.sqrt(accuracyC * accuracyC + 0.05 * 0.05);
+  push('measurement_uncertainty', 'u = √(a² + 0.05²)', '√(' + rnd(accuracyC, 3) + '² + 0.05²) = ' + rnd(uMeas, 4), rnd(uMeas, 4), '°C');
+
+  let status = 'safe';
+  let idx = 0;
+  if (riskIndex > 1.0) { status = 'critical'; idx = 2; }
+  else if (riskIndex > 0.8) { status = 'warning'; idx = 1; }
+  if (!deltaTValid) { status = 'critical'; idx = 2; }
+
+  const outputs = {
+    composite_margin_index: rnd(marginIndex, 2),
+    normalized_warmup_time: rnd(tNorm, 3),
+    warmup_rate: rnd(rate, 4),
+    warmup_margin_pct: rnd(mT, 2),
+    uniformity_margin_pct: rnd(mU, 2),
+    fluctuation_margin_pct: rnd(mF, 2),
+    composite_risk_index: rnd(riskIndex, 4),
+    measurement_uncertainty: rnd(uMeas, 4)
+  };
+
+  return { outputs, steps, status, triggered_threshold_index: idx };
+}
+return { calculate };
+})();
+
+const $ = id => document.getElementById(id);
+const sel = $('calcSel'), fields = $('fields'), caseSel = $('caseSel');
+function num(v){ if(typeof v === 'number') return Number.isFinite(v) ? (Math.round(v*1e6)/1e6).toString() : String(v); return v === null || v === undefined ? '-' : String(v); }
+Object.keys(SCHEMAS).forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = SCHEMAS[s].id + ' · ' + SCHEMAS[s].title; sel.appendChild(o); });
+function buildFields(slug){
+  const sc = SCHEMAS[slug]; fields.innerHTML = '';
+  sc.inputs.forEach(i => {
+    const lab = document.createElement('label'); lab.textContent = i.key + (i.unit ? ' (' + i.unit + ')' : ''); fields.appendChild(lab);
+    const row = document.createElement('div'); row.className = 'row';
+    let inp;
+    if (i.options && i.options.length){ inp = document.createElement('select'); i.options.forEach(v => { const o=document.createElement('option'); o.value=v; o.textContent=String(v); inp.appendChild(o); }); }
+    else { inp = document.createElement('input'); inp.type='number'; if(i.min!==undefined) inp.min=i.min; if(i.max!==undefined) inp.max=i.max; inp.step = i.step || 'any'; }
+    inp.id = 'f_' + i.key; inp.dataset.key = i.key; inp.value = i.def === undefined || i.def === null ? '' : i.def;
+    inp.addEventListener('input', run); inp.addEventListener('change', run);
+    row.appendChild(inp);
+    if (i.units && i.units.length > 1){ const u = document.createElement('select'); u.id='u_'+i.key; u.dataset.unit=i.key; i.units.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;u.appendChild(o);}); u.value=i.unit; u.addEventListener('change',run); row.appendChild(u); }
+    fields.appendChild(row);
+  });
+  caseSel.innerHTML = '';
+  const none = document.createElement('option'); none.value=''; none.textContent='— manual —'; caseSel.appendChild(none);
+  sc.cases.forEach((c,idx)=>{ const o=document.createElement('option'); o.value=String(idx); o.textContent=c.case_id+' · '+c.name; caseSel.appendChild(o); });
+}
+function collect(slug){
+  const sc = SCHEMAS[slug], inputs={}, units={};
+  sc.inputs.forEach(i=>{
+    const el = document.getElementById('f_'+i.key); let v = el ? el.value : i.def;
+    if (!(i.options && i.options.length) && v !== '') v = Number(v);
+    inputs[i.key] = v;
+    const u = document.getElementById('u_'+i.key); if(u) units[i.key]=u.value; else if(i.unit) units[i.key]=i.unit;
+  });
+  return {inputs, units};
+}
+function run(){
+  const slug = sel.value, sc = SCHEMAS[slug], fn = CALCS[slug];
+  if(!fn || !fn.calculate) return;
+  const {inputs, units} = collect(slug);
+  let r;
+  try { r = fn.calculate(inputs, units); } catch(e){ $('mainOut').textContent='error'; $('mainUnit').textContent=String(e.message||e); return; }
+  const outs = (r && r.outputs) || {};
+  const primary = sc.outputs.find(o=>o.primary) || sc.outputs[0];
+  const pk = primary ? primary.key : Object.keys(outs)[0];
+  $('mainOut').textContent = num(outs[pk]);
+  $('mainUnit').textContent = (primary && primary.unit) || '';
+  const badge = $('statusBadge'); badge.textContent = r.status || '-'; badge.className = 'status ' + (['safe','warning','critical'].includes(r.status) ? r.status : 'safe');
+  $('calcId').textContent = sc.id + ' · triggered_threshold_index=' + (r.triggered_threshold_index === undefined ? '-' : r.triggered_threshold_index);
+  const ob = $('outBody'); ob.innerHTML='';
+  Object.keys(outs).forEach(k=>{ const o=sc.outputs.find(x=>x.key===k); const tr=document.createElement('tr'); tr.innerHTML='<td class="mono">'+k+'</td><td class="mono">'+num(outs[k])+'</td><td>'+((o&&o.unit)||'')+'</td>'; ob.appendChild(tr); });
+  const sb = $('stepBody'); sb.innerHTML='';
+  ((r && r.steps) || []).forEach(s=>{ const tr=document.createElement('tr'); tr.innerHTML='<td>'+s.step_no+'</td><td class="mono">'+num(s.formula)+'</td><td class="mono">'+num(s.substituted)+'</td><td class="mono">'+num(s.value)+'</td><td>'+num(s.unit)+'</td>'; sb.appendChild(tr); });
+}
+sel.addEventListener('change', ()=>{ buildFields(sel.value); $('pdfBtn').href = SCHEMAS[sel.value].url; run(); });
+caseSel.addEventListener('change', ()=>{
+  const idx = caseSel.value; if(idx==='') return;
+  const c = SCHEMAS[sel.value].cases[Number(idx)];
+  Object.entries(c.inputs||{}).forEach(([k,v])=>{ const el=document.getElementById('f_'+k); if(el) el.value=v; });
+  Object.entries(c.units||{}).forEach(([k,v])=>{ const el=document.getElementById('u_'+k); if(el) el.value=v; });
+  run();
+});
+$('runBtn').addEventListener('click', run);
+$('resetBtn').addEventListener('click', ()=>{ buildFields(sel.value); run(); });
+buildFields(sel.value); run();
+
+</script></body></html>

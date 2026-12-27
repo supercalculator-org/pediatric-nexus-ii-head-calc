@@ -1,0 +1,317 @@
+{
+  "$schema_note": "SuperCalculator stateless MCP config example. Endpoint and API key are placeholders — fill before use.",
+  "mcpServers": {
+    "supercalculator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supercalculator/mcp-server@latest"
+      ],
+      "env": {
+        "SUPERCALC_DOMAIN": "www.supercalculator.top",
+        "SUPERCALC_GATEWAY": "rapidapi",
+        "SUPERCALC_API_KEY": "<GET_FROM_RAPIDAPI_OR_SMITHERY>"
+      }
+    }
+  },
+  "stateless_http_endpoint": "https://REPLACE-WITH-YOUR-MCP-ENDPOINT/mcp",
+  "endpoint_is_placeholder": true,
+  "transport": "stateless-json-rpc",
+  "zero_retention": true,
+  "article": {
+    "id": "TRD-02584",
+    "key": "pediatric-nexus-ii-head-ct-region-parameter-comparison",
+    "kind": "trend",
+    "domain": "HC",
+    "sub_category": "HC-08",
+    "report_url": "https://www.supercalculator.top/insights/pediatric-nexus-ii-head-ct-region-parameter-comparison"
+  },
+  "response_fields": [
+    "result",
+    "scientific_basis",
+    "audit_summary",
+    "audit_trail",
+    "report_url",
+    "citation",
+    "warnings",
+    "quota_remaining"
+  ],
+  "tools": [
+    {
+      "name": "calc_hc_1509_pediatric_nexus_ii_head_ct_decision_instrument_b",
+      "name_source": "generated from id + slug",
+      "calculator_id": "HC-1509",
+      "slug": "pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509",
+      "site_url": "https://www.supercalculator.top/calc/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "skull_fracture": {
+            "type": "string",
+            "description": "skull_fracture (empty)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "skull_fracture_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "altered_mental_status": {
+            "type": "string",
+            "description": "altered_mental_status (empty)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "altered_mental_status_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "loc": {
+            "type": "string",
+            "description": "loc (empty)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "loc_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "vomiting": {
+            "type": "string",
+            "description": "vomiting (empty)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "vomiting_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "severe_headache": {
+            "type": "string",
+            "description": "severe_headache (empty)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "severe_headache_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          }
+        },
+        "required": [
+          "skull_fracture",
+          "altered_mental_status",
+          "loc",
+          "vomiting",
+          "severe_headache"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "nexus_score": {
+            "type": "number",
+            "description": "nexus_score (points)"
+          },
+          "risk_category": {
+            "type": "number",
+            "description": "risk_category (category)"
+          }
+        }
+      },
+      "source": "src/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509.js"
+    },
+    {
+      "name": "calc_hc_4441_e4_life_support_07_014_hc_4441",
+      "name_source": "generated from id + slug",
+      "calculator_id": "HC-4441",
+      "slug": "e4-life_support-07-014--hc-4441",
+      "site_url": "https://www.supercalculator.top/calc/e4-life_support-07-014--hc-4441",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "setpoint_temp": {
+            "type": "number",
+            "description": "setpoint_temp (°C)",
+            "default": 32
+          },
+          "setpoint_temp_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F",
+              "K"
+            ],
+            "default": "°C"
+          },
+          "ambient_temp": {
+            "type": "number",
+            "description": "ambient_temp (°C)",
+            "default": 21
+          },
+          "ambient_temp_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F",
+              "K"
+            ],
+            "default": "°C"
+          },
+          "warmup_time": {
+            "type": "number",
+            "description": "warmup_time (min)",
+            "default": 20
+          },
+          "warmup_time_unit": {
+            "type": "string",
+            "enum": [
+              "min",
+              "s",
+              "h"
+            ],
+            "default": "min"
+          },
+          "temp_uniformity": {
+            "type": "number",
+            "description": "temp_uniformity (°C)",
+            "default": 0.5
+          },
+          "temp_uniformity_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F"
+            ],
+            "default": "°C"
+          },
+          "temp_fluctuation": {
+            "type": "number",
+            "description": "temp_fluctuation (°C)",
+            "default": 0.3
+          },
+          "temp_fluctuation_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F"
+            ],
+            "default": "°C"
+          },
+          "sensor_accuracy": {
+            "type": "number",
+            "description": "sensor_accuracy (°C)",
+            "default": 0.1
+          },
+          "sensor_accuracy_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F"
+            ],
+            "default": "°C"
+          },
+          "relative_humidity": {
+            "type": "number",
+            "description": "relative_humidity (%)",
+            "default": 60
+          },
+          "relative_humidity_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "device_mode": {
+            "type": "string",
+            "description": "device_mode (-)",
+            "enum": [
+              "incubator",
+              "hybrid",
+              "radiant_warmer"
+            ],
+            "default": "incubator"
+          }
+        },
+        "required": [
+          "setpoint_temp",
+          "ambient_temp",
+          "warmup_time",
+          "temp_uniformity",
+          "temp_fluctuation",
+          "sensor_accuracy",
+          "relative_humidity",
+          "device_mode"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "composite_margin_index": {
+            "type": "number",
+            "description": "composite_margin_index (%)"
+          },
+          "normalized_warmup_time": {
+            "type": "number",
+            "description": "normalized_warmup_time (min)"
+          },
+          "warmup_rate": {
+            "type": "number",
+            "description": "warmup_rate (°C/min)"
+          },
+          "warmup_margin_pct": {
+            "type": "number",
+            "description": "warmup_margin_pct (%)"
+          },
+          "uniformity_margin_pct": {
+            "type": "number",
+            "description": "uniformity_margin_pct (%)"
+          },
+          "fluctuation_margin_pct": {
+            "type": "number",
+            "description": "fluctuation_margin_pct (%)"
+          },
+          "composite_risk_index": {
+            "type": "number",
+            "description": "composite_risk_index (-)"
+          },
+          "measurement_uncertainty": {
+            "type": "number",
+            "description": "measurement_uncertainty (°C)"
+          }
+        }
+      },
+      "source": "src/e4-life_support-07-014--hc-4441.js"
+    }
+  ]
+}

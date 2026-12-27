@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-02584",
+  "article_key": "pediatric-nexus-ii-head-ct-region-parameter-comparison",
+  "title_en": "0 vs 1 Point: Four Regional Parameter Sets Split Pediatric NEXUS II Head CT at the Threshold",
+  "source_report": "https://www.supercalculator.top/insights/pediatric-nexus-ii-head-ct-region-parameter-comparison",
+  "chart_type": "bar",
+  "unit": "points",
+  "labels": [
+    "Mainland China",
+    "North America",
+    "European Union",
+    "Asia-Pacific/Other"
+  ],
+  "values": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "highlight_index": 1
+}

@@ -1,0 +1,21 @@
+{
+  "name": "0-vs-1-point-four-regional-parameter-sets-split-pediatric-nexus-ii-head-ct-at",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "0 vs 1 Point: Four Regional Parameter Sets Split Pediatric NEXUS II Head CT at the Threshold — reproducible calculators & Insights report",
+  "license": "MIT",
+  "author": "TRANSCEND DATA LLC",
+  "scripts": {
+    "run": "node src/run_all.js",
+    "test": "node src/run_all.js"
+  },
+  "keywords": [
+    "Health & Clinical",
+    "HC-08",
+    "trend",
+    "calculator",
+    "insights",
+    "open-data"
+  ]
+}

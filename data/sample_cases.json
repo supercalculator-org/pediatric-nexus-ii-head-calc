@@ -1,0 +1,664 @@
+{
+  "article_id": "TRD-02584",
+  "article_key": "pediatric-nexus-ii-head-ct-region-parameter-comparison",
+  "content_type": "data_trend_report",
+  "domain": "HC",
+  "sub_category": "HC-08",
+  "report_url": "https://www.supercalculator.top/insights/pediatric-nexus-ii-head-ct-region-parameter-comparison",
+  "calculators": [
+    {
+      "id": "HC-1509",
+      "slug": "pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509",
+      "url": "https://www.supercalculator.top/calc/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509",
+      "standard_ref": "REF-HC-08",
+      "title_en": "Pediatric NEXUS II Head CT Decision Instrument for Blunt Trauma",
+      "title_zh": "儿科 NEXUS II 头颅 CT 决策评分计算器",
+      "source_file": "src/pediatric-nexus-ii-head-ct-decision-instrument-blunt-trauma--hc-1509.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "skull_fracture",
+            "type": "select",
+            "default_value": 0,
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": 0,
+                "label_zh": "无/不确定",
+                "label_en": "No / Uncertain"
+              },
+              {
+                "value": 1,
+                "label_zh": "有（颅底或凹陷性骨折）",
+                "label_en": "Yes (basilar or depressed)"
+              }
+            ]
+          },
+          {
+            "key": "altered_mental_status",
+            "type": "select",
+            "default_value": 0,
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": 0,
+                "label_zh": "无",
+                "label_en": "No"
+              },
+              {
+                "value": 1,
+                "label_zh": "有（GCS<15/嗜睡/烦躁）",
+                "label_en": "Yes (GCS<15 / drowsy / agitated)"
+              }
+            ]
+          },
+          {
+            "key": "loc",
+            "type": "select",
+            "default_value": 0,
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": 0,
+                "label_zh": "无",
+                "label_en": "No"
+              },
+              {
+                "value": 1,
+                "label_zh": "有",
+                "label_en": "Yes"
+              }
+            ]
+          },
+          {
+            "key": "vomiting",
+            "type": "select",
+            "default_value": 0,
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": 0,
+                "label_zh": "无",
+                "label_en": "No"
+              },
+              {
+                "value": 1,
+                "label_zh": "有",
+                "label_en": "Yes"
+              }
+            ]
+          },
+          {
+            "key": "severe_headache",
+            "type": "select",
+            "default_value": 0,
+            "min": 0,
+            "max": 1,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": 0,
+                "label_zh": "无",
+                "label_en": "No"
+              },
+              {
+                "value": 1,
+                "label_zh": "有",
+                "label_en": "Yes"
+              }
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "key": "nexus_score",
+            "unit": "points",
+            "precision": 0,
+            "is_primary": true
+          },
+          {
+            "key": "risk_category",
+            "unit": "category",
+            "precision": 0,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": false
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "成人常规基准病例",
+          "name_zh_tw": "成人常規基準病例",
+          "name_en": "Standard Adult Baseline Case",
+          "name_ja": "標準的な成人ベースライン症例",
+          "name_fr": "Cas adulte standard de référence",
+          "name_es": "Caso adulto estándar de referencia",
+          "inputs": {
+            "skull_fracture": 0,
+            "altered_mental_status": 0,
+            "loc": 0,
+            "vomiting": 0,
+            "severe_headache": 0
+          },
+          "units": {
+            "skull_fracture": "empty",
+            "altered_mental_status": "empty",
+            "loc": "empty",
+            "vomiting": "empty",
+            "severe_headache": "empty"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "临界/轻度异常病例",
+          "name_zh_tw": "臨界/輕度異常病例",
+          "name_en": "Borderline / Mild Abnormal Case",
+          "name_ja": "境界域・軽度異常症例",
+          "name_fr": "Cas limite / anomalie légère",
+          "name_es": "Caso límite / anomalía leve",
+          "inputs": {
+            "skull_fracture": 0,
+            "altered_mental_status": 0,
+            "loc": 0,
+            "vomiting": 1,
+            "severe_headache": 0
+          },
+          "units": {
+            "skull_fracture": "empty",
+            "altered_mental_status": "empty",
+            "loc": "empty",
+            "vomiting": "empty",
+            "severe_headache": "empty"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "重度超限高危病例",
+          "name_zh_tw": "重度超限高危病例",
+          "name_en": "Severe High-Risk Alert Case",
+          "name_ja": "重度・高リスク警告症例",
+          "name_fr": "Cas sévère à haut risque",
+          "name_es": "Caso grave de alto riesgo",
+          "inputs": {
+            "skull_fracture": 1,
+            "altered_mental_status": 1,
+            "loc": 1,
+            "vomiting": 1,
+            "severe_headache": 1
+          },
+          "units": {
+            "skull_fracture": "empty",
+            "altered_mental_status": "empty",
+            "loc": "empty",
+            "vomiting": "empty",
+            "severe_headache": "empty"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "美制/传统单位换算",
+          "name_zh_tw": "美制/傳統單位換算",
+          "name_en": "US / Conventional Units Conversion",
+          "name_ja": "米国式・従来単位への換算",
+          "name_fr": "Conversion d'unités US / usuelles",
+          "name_es": "Conversión a unidades EE. UU. / convencionales",
+          "inputs": {
+            "skull_fracture": 1,
+            "altered_mental_status": 0,
+            "loc": 0,
+            "vomiting": 1,
+            "severe_headache": 0
+          },
+          "units": {
+            "skull_fracture": "empty",
+            "altered_mental_status": "empty",
+            "loc": "empty",
+            "vomiting": "empty",
+            "severe_headache": "empty"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "特殊人群参数校核",
+          "name_zh_tw": "特殊族群參數校核",
+          "name_en": "Special Population Calibration",
+          "name_ja": "特殊患者群のパラメータ校正",
+          "name_fr": "Calibration pour population spéciale",
+          "name_es": "Calibración para población especial",
+          "inputs": {
+            "skull_fracture": 0,
+            "altered_mental_status": 1,
+            "loc": 0,
+            "vomiting": 0,
+            "severe_headache": 0
+          },
+          "units": {
+            "skull_fracture": "empty",
+            "altered_mental_status": "empty",
+            "loc": "empty",
+            "vomiting": "empty",
+            "severe_headache": "empty"
+          },
+          "expected_status": "warning"
+        }
+      ]
+    },
+    {
+      "id": "HC-4441",
+      "slug": "e4-life_support-07-014--hc-4441",
+      "url": "https://www.supercalculator.top/calc/e4-life_support-07-014--hc-4441",
+      "standard_ref": "EXT4-IEC60601-2-19",
+      "title_en": "IEC 60601-2-19 Infant Incubator Warm-up Time & Steady-State Temperature Uniformity Calculator",
+      "title_zh": "IEC 60601-2-19 婴儿培养箱升温时间与稳态温度均匀性计算器",
+      "source_file": "src/e4-life_support-07-014--hc-4441.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "setpoint_temp",
+            "type": "number",
+            "default_value": 32,
+            "min": 28,
+            "max": 38,
+            "step": 0.1,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "°F",
+              "K"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "°F": 0.5555555556,
+              "K": 1
+            },
+            "options": []
+          },
+          {
+            "key": "ambient_temp",
+            "type": "number",
+            "default_value": 21,
+            "min": 10,
+            "max": 30,
+            "step": 0.1,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "°F",
+              "K"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "°F": 0.5555555556,
+              "K": 1
+            },
+            "options": []
+          },
+          {
+            "key": "warmup_time",
+            "type": "number",
+            "default_value": 20,
+            "min": 0,
+            "max": 180,
+            "step": 0.1,
+            "default_unit": "min",
+            "allowed_units": [
+              "min",
+              "s",
+              "h"
+            ],
+            "unit_factors_to_si": {
+              "min": 1,
+              "s": 0.0166666667,
+              "h": 60
+            },
+            "options": []
+          },
+          {
+            "key": "temp_uniformity",
+            "type": "number",
+            "default_value": 0.5,
+            "min": 0,
+            "max": 5,
+            "step": 0.01,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "°F"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "°F": 0.5555555556
+            },
+            "options": []
+          },
+          {
+            "key": "temp_fluctuation",
+            "type": "number",
+            "default_value": 0.3,
+            "min": 0,
+            "max": 3,
+            "step": 0.01,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "°F"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "°F": 0.5555555556
+            },
+            "options": []
+          },
+          {
+            "key": "sensor_accuracy",
+            "type": "number",
+            "default_value": 0.1,
+            "min": 0.01,
+            "max": 1,
+            "step": 0.01,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "°F"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "°F": 0.5555555556
+            },
+            "options": []
+          },
+          {
+            "key": "relative_humidity",
+            "type": "number",
+            "default_value": 60,
+            "min": 20,
+            "max": 95,
+            "step": 1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            },
+            "options": []
+          },
+          {
+            "key": "device_mode",
+            "type": "select",
+            "default_value": "incubator",
+            "min": 0,
+            "max": 0,
+            "step": 0,
+            "default_unit": "",
+            "allowed_units": [],
+            "unit_factors_to_si": {},
+            "options": [
+              {
+                "value": "incubator",
+                "label_zh": "婴儿培养箱",
+                "label_en": "Infant Incubator"
+              },
+              {
+                "value": "hybrid",
+                "label_zh": "混合式暖箱（OmniBed）",
+                "label_en": "Hybrid OmniBed"
+              },
+              {
+                "value": "radiant_warmer",
+                "label_zh": "辐射保暖台",
+                "label_en": "Radiant Warmer"
+              }
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "key": "composite_margin_index",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": true
+          },
+          {
+            "key": "normalized_warmup_time",
+            "unit": "min",
+            "precision": 3,
+            "is_primary": false
+          },
+          {
+            "key": "warmup_rate",
+            "unit": "°C/min",
+            "precision": 4,
+            "is_primary": false
+          },
+          {
+            "key": "warmup_margin_pct",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "uniformity_margin_pct",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "fluctuation_margin_pct",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "composite_risk_index",
+            "unit": "",
+            "precision": 4,
+            "is_primary": false
+          },
+          {
+            "key": "measurement_uncertainty",
+            "unit": "°C",
+            "precision": 4,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": true
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "成人常规基准病例",
+          "name_zh_tw": "成人常規基準病例",
+          "name_en": "Standard Adult Baseline Case",
+          "name_ja": "標準的な成人ベースライン症例",
+          "name_fr": "Cas adulte standard de référence",
+          "name_es": "Caso adulto estándar de referencia",
+          "inputs": {
+            "setpoint_temp": 32,
+            "ambient_temp": 21,
+            "warmup_time": 20,
+            "temp_uniformity": 0.5,
+            "temp_fluctuation": 0.3,
+            "sensor_accuracy": 0.1,
+            "relative_humidity": 60,
+            "device_mode": "incubator"
+          },
+          "units": {
+            "setpoint_temp": "°C",
+            "ambient_temp": "°C",
+            "warmup_time": "min",
+            "temp_uniformity": "°C",
+            "temp_fluctuation": "°C",
+            "sensor_accuracy": "°C",
+            "relative_humidity": "%"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "临界/轻度异常病例",
+          "name_zh_tw": "臨界/輕度異常病例",
+          "name_en": "Borderline / Mild Abnormal Case",
+          "name_ja": "境界域・軽度異常症例",
+          "name_fr": "Cas limite / anomalie légère",
+          "name_es": "Caso límite / anomalía leve",
+          "inputs": {
+            "setpoint_temp": 34,
+            "ambient_temp": 20,
+            "warmup_time": 28,
+            "temp_uniformity": 0.7,
+            "temp_fluctuation": 0.42,
+            "sensor_accuracy": 0.15,
+            "relative_humidity": 70,
+            "device_mode": "hybrid"
+          },
+          "units": {
+            "setpoint_temp": "°C",
+            "ambient_temp": "°C",
+            "warmup_time": "min",
+            "temp_uniformity": "°C",
+            "temp_fluctuation": "°C",
+            "sensor_accuracy": "°C",
+            "relative_humidity": "%"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "重度超限高危病例",
+          "name_zh_tw": "重度超限高危病例",
+          "name_en": "Severe High-Risk Alert Case",
+          "name_ja": "重度・高リスク警告症例",
+          "name_fr": "Cas sévère à haut risque",
+          "name_es": "Caso grave de alto riesgo",
+          "inputs": {
+            "setpoint_temp": 36,
+            "ambient_temp": 18,
+            "warmup_time": 45,
+            "temp_uniformity": 1.2,
+            "temp_fluctuation": 0.7,
+            "sensor_accuracy": 0.3,
+            "relative_humidity": 85,
+            "device_mode": "incubator"
+          },
+          "units": {
+            "setpoint_temp": "°C",
+            "ambient_temp": "°C",
+            "warmup_time": "min",
+            "temp_uniformity": "°C",
+            "temp_fluctuation": "°C",
+            "sensor_accuracy": "°C",
+            "relative_humidity": "%"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "美制/传统单位换算",
+          "name_zh_tw": "美制/傳統單位換算",
+          "name_en": "US / Conventional Units Conversion",
+          "name_ja": "米国式・従来単位への換算",
+          "name_fr": "Conversion d'unités US / usuelles",
+          "name_es": "Conversión a unidades EE. UU. / convencionales",
+          "inputs": {
+            "setpoint_temp": 89.6,
+            "ambient_temp": 69.8,
+            "warmup_time": 1200,
+            "temp_uniformity": 0.9,
+            "temp_fluctuation": 0.54,
+            "sensor_accuracy": 0.18,
+            "relative_humidity": 60,
+            "device_mode": "incubator"
+          },
+          "units": {
+            "setpoint_temp": "°F",
+            "ambient_temp": "°F",
+            "warmup_time": "s",
+            "temp_uniformity": "°F",
+            "temp_fluctuation": "°F",
+            "sensor_accuracy": "°F",
+            "relative_humidity": "%"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "特殊人群参数校核",
+          "name_zh_tw": "特殊族群參數校核",
+          "name_en": "Special Population Calibration",
+          "name_ja": "特殊患者群のパラメータ校正",
+          "name_fr": "Calibration pour population spéciale",
+          "name_es": "Calibración para población especial",
+          "inputs": {
+            "setpoint_temp": 33,
+            "ambient_temp": 22,
+            "warmup_time": 18,
+            "temp_uniformity": 0.35,
+            "temp_fluctuation": 0.2,
+            "sensor_accuracy": 0.08,
+            "relative_humidity": 55,
+            "device_mode": "hybrid"
+          },
+          "units": {
+            "setpoint_temp": "°C",
+            "ambient_temp": "°C",
+            "warmup_time": "min",
+            "temp_uniformity": "°C",
+            "temp_fluctuation": "°C",
+            "sensor_accuracy": "°C",
+            "relative_humidity": "%"
+          },
+          "expected_status": "safe"
+        }
+      ]
+    }
+  ]
+}
